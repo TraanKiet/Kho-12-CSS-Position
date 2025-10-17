@@ -1,0 +1,16 @@
+.mess {
+  margin: 3rem;
+  font-size: 5.5rem;
+  color: blue;
+  position: relative;
+}
+.mess-number {
+  color: white;
+  font-size: 1.5rem;
+  padding: 0.5rem;
+  background: red;
+  border-radius: 100%;
+  position: absolute;
+  left: 75px;
+  top: -10px;
+}
