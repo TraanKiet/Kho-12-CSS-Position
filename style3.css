@@ -1,0 +1,13 @@
+/* Phím tắt chọn các giá trị giống nhau ctrl + shift + L */
+.content {
+  width: 400px;
+  height: 400px;
+  background: rgb(103, 191, 153);
+  overflow: auto;
+}
+h2 {
+  background-color: lightblue;
+  position: sticky;
+  top: 0;
+}
+/* Sticky dùng để tạo hiệu ứng bám dính , khi nội dung trong thẻ cha gần nhất có thanh cuộn */
